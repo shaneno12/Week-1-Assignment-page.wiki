@@ -1,6 +1,6 @@
 # Welcome to the Week-1-Assignment-page wiki!
 
-[[dragon link ](http://vignette1.wikia.nocookie.net/seraphina/images/b/b2/Dragonseraphina.jpg/revision/latest?cb=20160103194957)](Dragon link)
+[[DRAGON LINK ](http://vignette1.wikia.nocookie.net/seraphina/images/b/b2/Dragonseraphina.jpg/revision/latest?cb=20160103194957)](Dragon link)
 
 ![Dragon](http://vignette1.wikia.nocookie.net/seraphina/images/b/b2/Dragonseraphina.jpg/revision/latest?cb=20160103194957)
 
